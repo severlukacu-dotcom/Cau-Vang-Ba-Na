@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.vite/
+sound-*/
+.compare/
+*.local
+__pycache__/
+qa/frames/
+qa/*.jpg
+qa/*.json
+*.zip
