@@ -1,0 +1,544 @@
+{
+  "pass": true,
+  "checks": {
+    "start": true,
+    "drag": true,
+    "pinchOut": true,
+    "pinchIn": true,
+    "motion": true,
+    "slider": true,
+    "restored": true,
+    "reset": true,
+    "menu": true,
+    "night": true,
+    "tour": true,
+    "stop": true,
+    "download": true,
+    "console": true,
+    "offline": true
+  },
+  "start": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 0,
+    "previousFastStats": {
+      "calls": 0,
+      "triangles": 0,
+      "pixels": 0
+    },
+    "inputToFrameStartMs": 0,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "hero",
+    "walker": null,
+    "handFaces": 59000,
+    "atmosphere": "sunset",
+    "time": 0.016,
+    "paused": false,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -65.00000000000001,
+        24.000000000000004,
+        33
+      ],
+      "target": [
+        -9.4,
+        1.1,
+        3
+      ],
+      "fov": 72
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 92,
+    "triangles": 360328,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 39,
+    "visitorPosition": [
+      -63.96975478467344,
+      0,
+      33.572037489181014
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "layout": [
+    {
+      "name": "Cầu Vàng\n          \n            BÀ NÀ HILLS  ĐÀ NẴNG",
+      "inside": true
+    },
+    {
+      "name": "Thay đổi bầu trời",
+      "inside": true
+    },
+    {
+      "name": "Bật âm thanh",
+      "inside": true
+    },
+    {
+      "name": "Chụp ảnh",
+      "inside": true
+    },
+    {
+      "name": "Toàn màn hình",
+      "inside": true
+    },
+    {
+      "name": "Phóng to",
+      "inside": true
+    },
+    {
+      "name": "Thu phóng",
+      "inside": true
+    },
+    {
+      "name": "Thu nhỏ",
+      "inside": true
+    },
+    {
+      "name": "Đặt lại góc nhìn",
+      "inside": true
+    },
+    {
+      "name": "Bay tự động",
+      "inside": true
+    },
+    {
+      "name": "Toàn cảnh",
+      "inside": true
+    },
+    {
+      "name": "Trên cầu",
+      "inside": true
+    },
+    {
+      "name": "Bàn tay",
+      "inside": true
+    },
+    {
+      "name": "Trên cao",
+      "inside": true
+    },
+    {
+      "name": "Đi bộ",
+      "inside": true
+    },
+    {
+      "name": "Thả đèn trời",
+      "inside": true
+    }
+  ],
+  "rotated": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 2,
+    "previousFastStats": {
+      "calls": 84,
+      "triangles": 192102,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 4.800000000046566,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "hero",
+    "walker": null,
+    "handFaces": 59000,
+    "atmosphere": "sunset",
+    "time": 0.016,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.6098155069706652,
+    "elevation": 0.2690578244895327,
+    "pose": {
+      "position": [
+        -74.13245253337136,
+        18.963185770885154,
+        0.47291014610264037
+      ],
+      "target": [
+        -9.4,
+        1.1,
+        3
+      ],
+      "fov": 72
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 95,
+    "triangles": 367360,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 44,
+    "visitorPosition": [
+      -63.96975478467344,
+      0,
+      33.572037489181014
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "farther": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 4,
+    "previousFastStats": {
+      "calls": 85,
+      "triangles": 199932,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 1,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "hero",
+    "walker": null,
+    "handFaces": 59000,
+    "atmosphere": "sunset",
+    "time": 0.016,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 129.12841094383398,
+    "requestedDistance": 129.12841094383398,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.6098155069706652,
+    "elevation": 0.2690578244895327,
+    "pose": {
+      "position": [
+        -133.78784996608613,
+        35.42533736366167,
+        -1.8559765819988483
+      ],
+      "target": [
+        -9.4,
+        1.1,
+        3
+      ],
+      "fov": 72
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 93,
+    "triangles": 299774,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 52,
+    "visitorPosition": [
+      -63.96975478467344,
+      0,
+      33.572037489181014
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "nearer": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 6,
+    "previousFastStats": {
+      "calls": 84,
+      "triangles": 192102,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.19999999995343387,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "hero",
+    "walker": null,
+    "handFaces": 59000,
+    "atmosphere": "sunset",
+    "time": 0.016,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 65.20345503104488,
+    "requestedDistance": 65.20345503104488,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.6098155069706652,
+    "elevation": 0.2690578244895327,
+    "pose": {
+      "position": [
+        -72.20970641851873,
+        18.43259609452223,
+        0.5479722209708786
+      ],
+      "target": [
+        -9.4,
+        1.1,
+        3
+      ],
+      "fov": 72
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 95,
+    "triangles": 367360,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 44,
+    "visitorPosition": [
+      -63.96975478467344,
+      0,
+      33.572037489181014
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "slider": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 8,
+    "previousFastStats": {
+      "calls": 87,
+      "triangles": 203216,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.30000000004656613,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "hero",
+    "walker": null,
+    "handFaces": 59000,
+    "atmosphere": "sunset",
+    "time": 0.016,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 320,
+    "requestedDistance": 320,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.6098155069706652,
+    "elevation": 0.2690578244895327,
+    "pose": {
+      "position": [
+        -298.7001632046225,
+        137.40062882111988,
+        -8.2939874599739
+      ],
+      "target": [
+        -9.4,
+        1.1,
+        3
+      ],
+      "fov": 72
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 89,
+    "triangles": 203218,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 54,
+    "visitorPosition": [
+      -63.96975478467344,
+      0,
+      33.572037489181014
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "restored": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 8,
+    "previousFastStats": {
+      "calls": 87,
+      "triangles": 203216,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.30000000004656613,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "hero",
+    "walker": null,
+    "handFaces": 59000,
+    "atmosphere": "sunset",
+    "time": 0.016,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 320,
+    "requestedDistance": 320,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.6098155069706652,
+    "elevation": 0.2690578244895327,
+    "pose": {
+      "position": [
+        -298.7001632046225,
+        137.40062882111988,
+        -8.2939874599739
+      ],
+      "target": [
+        -9.4,
+        1.1,
+        3
+      ],
+      "fov": 72
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 89,
+    "triangles": 203218,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 54,
+    "visitorPosition": [
+      -63.96975478467344,
+      0,
+      33.572037489181014
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "external": [],
+  "messages": []
+}

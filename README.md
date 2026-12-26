@@ -2,6 +2,10 @@
 
 [**Mở Cầu Vàng 3D trên GitHub Pages**](https://severlukacu-dotcom.github.io/Cau-Vang-Ba-Na/) · [Tải HTML ngoại tuyến](https://github.com/severlukacu-dotcom/Cau-Vang-Ba-Na/raw/refs/heads/gh-pages/index.html)
 
+![Góc nhìn người đi bộ và joystick](qa/frames/walk-landscape.jpg)
+
+[Ảnh dọc trên điện thoại](qa/frames/walk-portrait.jpg) · [Xem 16 phối cảnh](qa/overview.jpg)
+
 ## Đi bộ trên iPhone
 
 Chạm **Đi bộ** ở cuối màn hình. Kéo cần tròn bên trái để di chuyển và vuốt trên cảnh bằng tay phải để nhìn quanh. Hai ngón có thể thao tác cùng lúc. Đẩy cần thẳng lên khi nhìn dọc cầu để tự men theo đường cong. Thả cần để dừng.
@@ -87,6 +91,8 @@ node qa/fallback.mjs
 ```
 
 Đặt biến môi trường CHROME_PATH nếu Chromium dùng đường dẫn khác. Trên macOS, dùng `npm run qa:metal` để chọn Google Chrome ở /Applications và kiểm tra chuỗi nhận diện GPU Metal. Trên Linux, bài thử dùng ANGLE SwiftShader. Chế độ mô phỏng cảm ứng trong Chromium không xác nhận tốc độ hay khả năng tương thích của phần cứng iPhone.
+
+[Báo cáo đồ họa](qa/report.json) · [Cảm ứng](qa/touch.json) · [Đi bộ](qa/walk.json)
 
 Ảnh tổng hợp **qa/overview.jpg** gồm bốn hàng ánh sáng và bốn cột góc nhìn. Báo cáo **qa/walk.json** ghi kết quả điều khiển đa điểm khi đi bộ và xoay màn hình. Báo cáo **qa/report.json** ghi thông số trình duyệt, kích thước, âm thanh, yêu cầu mạng và lỗi. **qa/touch.json** ghi khoảng cách sau cử chỉ, kiểm tra giao diện dọc 390 × 844 và tải ảnh.
 

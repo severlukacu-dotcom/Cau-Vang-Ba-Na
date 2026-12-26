@@ -1,0 +1,843 @@
+{
+  "pass": true,
+  "checks": {
+    "enter": true,
+    "forward": true,
+    "dual": true,
+    "release": true,
+    "fast": true,
+    "edge": true,
+    "cancel": true,
+    "rotate": true,
+    "layout": true,
+    "end": true,
+    "back": true,
+    "exit": true,
+    "keyboard": true,
+    "console": true,
+    "offline": true
+  },
+  "messages": [],
+  "external": [],
+  "start": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 0,
+    "previousFastStats": {
+      "calls": 0,
+      "triangles": 0,
+      "pixels": 0
+    },
+    "inputToFrameStartMs": 0,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -33,
+      "v": 0,
+      "yaw": 0,
+      "pitch": -0.065,
+      "moving": false,
+      "stick": false,
+      "looking": false,
+      "fast": false
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 0,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -31.972768326207387,
+        1.624,
+        7.05261364229483
+      ],
+      "target": [
+        -31.0674816646519,
+        1.5590457611652175,
+        6.632807726106034
+      ],
+      "fov": 86
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 93,
+    "triangles": 416002,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 24,
+    "visitorPosition": [
+      -63.97979235570651,
+      0,
+      33.588455861687656
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "go": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 2,
+    "previousFastStats": {
+      "calls": 88,
+      "triangles": 340584,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.19999999995343387,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -30.48,
+      "v": 0,
+      "yaw": 0,
+      "pitch": -0.065,
+      "moving": true,
+      "stick": true,
+      "looking": false,
+      "fast": false
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 1.5,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -29.669462484809856,
+        1.6120950469730224,
+        6.030556698924201
+      ],
+      "target": [
+        -28.75075610472605,
+        1.5471408081382398,
+        5.640993438271063
+      ],
+      "fov": 86
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 93,
+    "triangles": 415780,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 23,
+    "visitorPosition": [
+      -62.97452561687193,
+      0,
+      32.091750643584994
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "both": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 3,
+    "previousFastStats": {
+      "calls": 89,
+      "triangles": 354376,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.4000000001396984,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -29.249459229586954,
+      "v": 0.5404677717970491,
+      "yaw": 0.41384615384615386,
+      "pitch": 0.20082717948717949,
+      "moving": true,
+      "stick": true,
+      "looking": true,
+      "fast": false
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 2.3,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -28.32981681360436,
+        1.6122230670732745,
+        6.060293942519181
+      ],
+      "target": [
+        -27.350326495709655,
+        1.8117030207777995,
+        6.088692273818187
+      ],
+      "fov": 86
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 95,
+    "triangles": 429660,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 37,
+    "visitorPosition": [
+      -62.38860281027507,
+      0,
+      31.328565250777835
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "rest": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 4,
+    "previousFastStats": {
+      "calls": 90,
+      "triangles": 354242,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.5,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -29.249459229586954,
+      "v": 0.5404677717970491,
+      "yaw": 0.41384615384615386,
+      "pitch": 0.20082717948717949,
+      "moving": false,
+      "stick": false,
+      "looking": false,
+      "fast": false
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 3.3,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -28.32981681360436,
+        1.6122230670732745,
+        6.060293942519181
+      ],
+      "target": [
+        -27.350326495709655,
+        1.8117030207777995,
+        6.088692273818187
+      ],
+      "fov": 86
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 94,
+    "triangles": 423304,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 37,
+    "visitorPosition": [
+      -61.6576416708752,
+      0,
+      30.374878530036497
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "fast": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 7,
+    "previousFastStats": {
+      "calls": 88,
+      "triangles": 340462,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.09999999986030161,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -25.875465348601253,
+      "v": 0.5404677717970491,
+      "yaw": 0,
+      "pitch": -0.065,
+      "moving": true,
+      "stick": true,
+      "looking": false,
+      "fast": true
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 4.3,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -25.19797458764562,
+        1.6123184672900785,
+        4.871924806166973
+      ],
+      "target": [
+        -24.257366185565356,
+        1.547364228455296,
+        4.538702986963303
+      ],
+      "fov": 86
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 94,
+    "triangles": 411878,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 22,
+    "visitorPosition": [
+      -60.92538341105217,
+      0,
+      29.422983719183073
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "edge": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 8,
+    "previousFastStats": {
+      "calls": 89,
+      "triangles": 336460,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 0.10000000009313226,
+    "effectiveResolution": [
+      530,
+      1148
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -25.875465348601253,
+      "v": 1.2,
+      "yaw": 0,
+      "pitch": -0.065,
+      "moving": true,
+      "stick": true,
+      "looking": false,
+      "fast": true
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 6.8,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -24.977738974791134,
+        1.6128579595999244,
+        5.49359918626395
+      ],
+      "target": [
+        -24.03713057271087,
+        1.5479037207651418,
+        5.1603773670602795
+      ],
+      "fov": 86
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      530,
+      1148
+    ],
+    "calls": 94,
+    "triangles": 411228,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 23,
+    "visitorPosition": [
+      -59.07956509501534,
+      0,
+      27.054785857208884
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "landscape": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 9,
+    "previousFastStats": {
+      "calls": 89,
+      "triangles": 335810,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 4.100000000093132,
+    "effectiveResolution": [
+      1148,
+      530
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -25.875465348601253,
+      "v": 1.2,
+      "yaw": 0,
+      "pitch": -0.065,
+      "moving": false,
+      "stick": false,
+      "looking": false,
+      "fast": true
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 6.8,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -24.977738974791134,
+        1.6128579595999244,
+        5.49359918626395
+      ],
+      "target": [
+        -24.03713057271087,
+        1.5479037207651418,
+        5.1603773670602795
+      ],
+      "fov": 66
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      1148,
+      530
+    ],
+    "calls": 97,
+    "triangles": 431704,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 37,
+    "visitorPosition": [
+      -59.07956509501534,
+      0,
+      27.054785857208884
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "boxes": [
+    {
+      "x": 18,
+      "y": 14,
+      "width": 92,
+      "height": 34
+    },
+    {
+      "x": 215.515625,
+      "y": 14,
+      "width": 126,
+      "height": 34
+    },
+    {
+      "x": 22,
+      "y": 262.8125,
+      "width": 109.1875,
+      "height": 109.1875
+    },
+    {
+      "x": 777,
+      "y": 329,
+      "width": 43,
+      "height": 43
+    },
+    {
+      "x": 777,
+      "y": 277,
+      "width": 43,
+      "height": 43
+    },
+    {
+      "x": 546,
+      "y": 14,
+      "width": 148,
+      "height": 34
+    },
+    {
+      "x": 748,
+      "y": 14,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "x": 792,
+      "y": 14,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "x": 704,
+      "y": 14,
+      "width": 34,
+      "height": 34
+    }
+  ],
+  "end": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 10,
+    "previousFastStats": {
+      "calls": 91,
+      "triangles": 350444,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 28.600000000093132,
+    "effectiveResolution": [
+      1148,
+      530
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": 74.52,
+      "v": 0,
+      "yaw": 0,
+      "pitch": -0.065,
+      "moving": true,
+      "stick": false,
+      "looking": false,
+      "fast": true
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 80,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        63.14007231615435,
+        1.6358425928576144,
+        33.69951220244855
+      ],
+      "target": [
+        63.69548230924301,
+        1.5708883540228318,
+        34.528548200722845
+      ],
+      "fov": 66
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      1148,
+      530
+    ],
+    "calls": 74,
+    "triangles": 251538,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 1,
+    "visitorPosition": [
+      20.254849507505245,
+      0,
+      2.0139628272778225
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  },
+  "back": {
+    "mobile": true,
+    "fastFrame": false,
+    "framesMoving": 11,
+    "previousFastStats": {
+      "calls": 69,
+      "triangles": 222520,
+      "pixels": 235620
+    },
+    "inputToFrameStartMs": 5.699999999953434,
+    "effectiveResolution": [
+      1148,
+      530
+    ],
+    "renderScale": 1,
+    "dimensions": {
+      "unit": "m",
+      "length": 150,
+      "overallWidth": 5,
+      "walkingWidth": 3,
+      "bedsEach": 1,
+      "piers": 7,
+      "spans": 8,
+      "abutments": 2
+    },
+    "camera": "firstPerson",
+    "walker": {
+      "s": -74.52,
+      "v": 0,
+      "yaw": 0,
+      "pitch": -0.065,
+      "moving": true,
+      "stick": false,
+      "looking": false,
+      "fast": true
+    },
+    "handFaces": 59000,
+    "atmosphere": "day",
+    "time": 190,
+    "paused": true,
+    "hud": true,
+    "audio": false,
+    "tour": false,
+    "ritual": 0,
+    "distance": 67.1994791646483,
+    "requestedDistance": 67.1994791646483,
+    "range": [
+      10,
+      320
+    ],
+    "azimuth": -1.0759973251524835,
+    "elevation": 0.34774265861275544,
+    "pose": {
+      "position": [
+        -63.14007231615435,
+        1.6132875811188663,
+        33.69951220244855
+      ],
+      "target": [
+        -62.58466232306569,
+        1.5483333422840837,
+        32.87047620417426
+      ],
+      "fov": 66
+    },
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "resolution": [
+      1148,
+      530
+    ],
+    "calls": 102,
+    "triangles": 398808,
+    "trees": 6737,
+    "hands": 2,
+    "visitors": 54,
+    "inView": 52,
+    "visitorPosition": [
+      1.9747290951985605,
+      0,
+      0.7152829904429154
+    ],
+    "cabins": 10,
+    "birds": 22,
+    "lanterns": 140
+  }
+}
