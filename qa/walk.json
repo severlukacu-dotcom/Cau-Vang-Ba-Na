@@ -113,7 +113,7 @@
       "triangles": 340584,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.19999999995343387,
+    "inputToFrameStartMs": 0.09999999962747097,
     "effectiveResolution": [
       530,
       1148
@@ -198,7 +198,7 @@
       "triangles": 354376,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.4000000001396984,
+    "inputToFrameStartMs": 0.2999999998137355,
     "effectiveResolution": [
       530,
       1148
@@ -283,7 +283,7 @@
       "triangles": 354242,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.5,
+    "inputToFrameStartMs": 5.399999999906868,
     "effectiveResolution": [
       530,
       1148
@@ -368,7 +368,7 @@
       "triangles": 340462,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.09999999986030161,
+    "inputToFrameStartMs": 2.2000000001862645,
     "effectiveResolution": [
       530,
       1148
@@ -453,7 +453,7 @@
       "triangles": 336460,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.10000000009313226,
+    "inputToFrameStartMs": 0.20000000018626451,
     "effectiveResolution": [
       530,
       1148
@@ -534,11 +534,11 @@
     "fastFrame": false,
     "framesMoving": 9,
     "previousFastStats": {
-      "calls": 89,
-      "triangles": 335810,
+      "calls": 92,
+      "triangles": 356286,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 4.100000000093132,
+    "inputToFrameStartMs": 15178.600000000093,
     "effectiveResolution": [
       1148,
       530
@@ -679,7 +679,7 @@
       "triangles": 350444,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 28.600000000093132,
+    "inputToFrameStartMs": 33.3000000002794,
     "effectiveResolution": [
       1148,
       530
@@ -758,13 +758,13 @@
   "back": {
     "mobile": true,
     "fastFrame": false,
-    "framesMoving": 11,
+    "framesMoving": 10,
     "previousFastStats": {
-      "calls": 69,
-      "triangles": 222520,
+      "calls": 91,
+      "triangles": 350444,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 5.699999999953434,
+    "inputToFrameStartMs": 14.699999999720603,
     "effectiveResolution": [
       1148,
       530

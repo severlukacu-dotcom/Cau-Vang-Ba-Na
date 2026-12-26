@@ -46,7 +46,7 @@
     "walker": null,
     "handFaces": 59000,
     "atmosphere": "sunset",
-    "time": 0.016,
+    "time": 0.04935599999999977,
     "paused": false,
     "hud": true,
     "audio": false,
@@ -85,9 +85,9 @@
     "visitors": 54,
     "inView": 39,
     "visitorPosition": [
-      -63.96975478467344,
+      -63.94879737779829,
       0,
-      33.572037489181014
+      33.53782888035371
     ],
     "cabins": 10,
     "birds": 22,
@@ -168,7 +168,7 @@
       "triangles": 192102,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 4.800000000046566,
+    "inputToFrameStartMs": 11.400000000372529,
     "effectiveResolution": [
       530,
       1148
@@ -188,7 +188,7 @@
     "walker": null,
     "handFaces": 59000,
     "atmosphere": "sunset",
-    "time": 0.016,
+    "time": 0.04935599999999977,
     "paused": true,
     "hud": true,
     "audio": false,
@@ -227,9 +227,9 @@
     "visitors": 54,
     "inView": 44,
     "visitorPosition": [
-      -63.96975478467344,
+      -63.94879737779829,
       0,
-      33.572037489181014
+      33.53782888035371
     ],
     "cabins": 10,
     "birds": 22,
@@ -244,7 +244,7 @@
       "triangles": 199932,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 1,
+    "inputToFrameStartMs": 11.899999999906868,
     "effectiveResolution": [
       530,
       1148
@@ -264,7 +264,7 @@
     "walker": null,
     "handFaces": 59000,
     "atmosphere": "sunset",
-    "time": 0.016,
+    "time": 0.04935599999999977,
     "paused": true,
     "hud": true,
     "audio": false,
@@ -303,9 +303,9 @@
     "visitors": 54,
     "inView": 52,
     "visitorPosition": [
-      -63.96975478467344,
+      -63.94879737779829,
       0,
-      33.572037489181014
+      33.53782888035371
     ],
     "cabins": 10,
     "birds": 22,
@@ -320,7 +320,7 @@
       "triangles": 192102,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.19999999995343387,
+    "inputToFrameStartMs": 2.2999999998137355,
     "effectiveResolution": [
       530,
       1148
@@ -340,7 +340,7 @@
     "walker": null,
     "handFaces": 59000,
     "atmosphere": "sunset",
-    "time": 0.016,
+    "time": 0.04935599999999977,
     "paused": true,
     "hud": true,
     "audio": false,
@@ -379,9 +379,9 @@
     "visitors": 54,
     "inView": 44,
     "visitorPosition": [
-      -63.96975478467344,
+      -63.94879737779829,
       0,
-      33.572037489181014
+      33.53782888035371
     ],
     "cabins": 10,
     "birds": 22,
@@ -396,7 +396,7 @@
       "triangles": 203216,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.30000000004656613,
+    "inputToFrameStartMs": 3122.7000000001863,
     "effectiveResolution": [
       530,
       1148
@@ -416,7 +416,7 @@
     "walker": null,
     "handFaces": 59000,
     "atmosphere": "sunset",
-    "time": 0.016,
+    "time": 0.04935599999999977,
     "paused": true,
     "hud": true,
     "audio": false,
@@ -455,9 +455,9 @@
     "visitors": 54,
     "inView": 54,
     "visitorPosition": [
-      -63.96975478467344,
+      -63.94879737779829,
       0,
-      33.572037489181014
+      33.53782888035371
     ],
     "cabins": 10,
     "birds": 22,
@@ -472,7 +472,7 @@
       "triangles": 203216,
       "pixels": 235620
     },
-    "inputToFrameStartMs": 0.30000000004656613,
+    "inputToFrameStartMs": 3122.7000000001863,
     "effectiveResolution": [
       530,
       1148
@@ -492,7 +492,7 @@
     "walker": null,
     "handFaces": 59000,
     "atmosphere": "sunset",
-    "time": 0.016,
+    "time": 0.04935599999999977,
     "paused": true,
     "hud": true,
     "audio": false,
@@ -531,9 +531,9 @@
     "visitors": 54,
     "inView": 54,
     "visitorPosition": [
-      -63.96975478467344,
+      -63.94879737779829,
       0,
-      33.572037489181014
+      33.53782888035371
     ],
     "cabins": 10,
     "birds": 22,

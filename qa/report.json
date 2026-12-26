@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-26T05:58:47.124Z",
+  "testedAt": "2026-12-26T06:12:56.556Z",
   "platform": "linux",
   "executable": "/tmp/chromium",
   "args": [
@@ -16,8 +16,8 @@
   },
   "metalRequested": false,
   "metalVerified": false,
-  "sha256": "7fc79f1aa303c779c846f1a9f0c0d11f2dc8bdd23a528f6db5b3ed0163af1d6d",
-  "bytes": 4312765,
+  "sha256": "0df8d7cfd9c8290ea874d88f0fe2538656af53ecdf38f103f5db055e931e19ad",
+  "bytes": 4298384,
   "files": [
     "index.html"
   ],
@@ -29,10 +29,20 @@
   "errors": [],
   "screens": [
     {
+      "handLight": {
+        "left": {
+          "p10": 157,
+          "median": 175
+        },
+        "right": {
+          "p10": 146,
+          "median": 175
+        }
+      },
       "filename": "frames/hero-sunset.jpg",
-      "mean": 121.96784924412061,
-      "sd": 49.16275669012858,
-      "whiteFraction": 8.573388203017833e-7,
+      "mean": 129.79225881170538,
+      "sd": 50.33535300987823,
+      "whiteFraction": 0.0000042866941015089165,
       "blackFraction": 0.000038580246913580246,
       "pass": true,
       "metrics": {
@@ -114,9 +124,9 @@
     },
     {
       "filename": "frames/walk-sunset.jpg",
-      "mean": 121.37663326369085,
-      "sd": 53.713033701639255,
-      "whiteFraction": 0.000006001371742112483,
+      "mean": 129.3495816238768,
+      "sd": 54.946816054800486,
+      "whiteFraction": 0.000006858710562414266,
       "blackFraction": 0,
       "pass": true,
       "metrics": {
@@ -198,10 +208,10 @@
     },
     {
       "filename": "frames/hands-sunset.jpg",
-      "mean": 114.09805325699716,
-      "sd": 45.41956963120218,
+      "mean": 127.678358788033,
+      "sd": 46.82905007929299,
       "whiteFraction": 0.00001800411522633745,
-      "blackFraction": 0.00018604252400548696,
+      "blackFraction": 0.0001843278463648834,
       "pass": true,
       "metrics": {
         "mobile": false,
@@ -282,8 +292,8 @@
     },
     {
       "filename": "frames/aerial-sunset.jpg",
-      "mean": 101.26054043676706,
-      "sd": 36.2781141075162,
+      "mean": 102.82513790901204,
+      "sd": 38.45771841064125,
       "whiteFraction": 0.00003429355281207133,
       "blackFraction": 0,
       "pass": true,
@@ -365,10 +375,20 @@
       }
     },
     {
+      "handLight": {
+        "left": {
+          "p10": 171,
+          "median": 187
+        },
+        "right": {
+          "p10": 156,
+          "median": 183
+        }
+      },
       "filename": "frames/hero-day.jpg",
-      "mean": 130.609223083559,
-      "sd": 53.6520737586374,
-      "whiteFraction": 0.00002914951989026063,
+      "mean": 138.98169485229803,
+      "sd": 54.36754094362682,
+      "whiteFraction": 0.000030006858710562415,
       "blackFraction": 0.00002657750342935528,
       "pass": true,
       "metrics": {
@@ -450,10 +470,10 @@
     },
     {
       "filename": "frames/walk-day.jpg",
-      "mean": 135.5666977986499,
-      "sd": 55.56799788011076,
-      "whiteFraction": 0.000046296296296296294,
-      "blackFraction": 0.000003429355281207133,
+      "mean": 144.0345067483509,
+      "sd": 55.41580718432073,
+      "whiteFraction": 0.00004715363511659808,
+      "blackFraction": 0.0000042866941015089165,
       "pass": true,
       "metrics": {
         "mobile": false,
@@ -534,10 +554,10 @@
     },
     {
       "filename": "frames/hands-day.jpg",
-      "mean": 130.0804834753697,
-      "sd": 54.814790352728004,
-      "whiteFraction": 0.00003943758573388203,
-      "blackFraction": 0.0000977366255144033,
+      "mean": 143.1813144265342,
+      "sd": 54.75989215749793,
+      "whiteFraction": 0.00004029492455418381,
+      "blackFraction": 0.00009687928669410152,
       "pass": true,
       "metrics": {
         "mobile": false,
@@ -618,8 +638,8 @@
     },
     {
       "filename": "frames/aerial-day.jpg",
-      "mean": 114.62077033283303,
-      "sd": 44.693708918265344,
+      "mean": 116.1771048671801,
+      "sd": 46.44436824240462,
       "whiteFraction": 0.00002143347050754458,
       "blackFraction": 0,
       "pass": true,
@@ -701,11 +721,21 @@
       }
     },
     {
+      "handLight": {
+        "left": {
+          "p10": 103,
+          "median": 122
+        },
+        "right": {
+          "p10": 97,
+          "median": 111
+        }
+      },
       "filename": "frames/hero-night.jpg",
-      "mean": 49.39808367029235,
-      "sd": 44.97701218487286,
-      "whiteFraction": 0.00012431412894375857,
-      "blackFraction": 0.01712877229080933,
+      "mean": 60.238874873505324,
+      "sd": 50.14401046578074,
+      "whiteFraction": 0.00011402606310013717,
+      "blackFraction": 0.016199417009602195,
       "pass": true,
       "metrics": {
         "mobile": false,
@@ -786,10 +816,10 @@
     },
     {
       "filename": "frames/walk-night.jpg",
-      "mean": 48.04309759952464,
-      "sd": 46.69272862288364,
-      "whiteFraction": 0.00004286694101508916,
-      "blackFraction": 0.018247599451303154,
+      "mean": 59.67965649443267,
+      "sd": 52.015176942549196,
+      "whiteFraction": 0.00006258573388203018,
+      "blackFraction": 0.01806841563786008,
       "pass": true,
       "metrics": {
         "mobile": false,
@@ -870,10 +900,10 @@
     },
     {
       "filename": "frames/hands-night.jpg",
-      "mean": 50.74916211486365,
-      "sd": 41.432915955947806,
-      "whiteFraction": 0.0001174554183813443,
-      "blackFraction": 0.011286865569272976,
+      "mean": 67.19838426636326,
+      "sd": 47.15934743657182,
+      "whiteFraction": 0.00011659807956104253,
+      "blackFraction": 0.007912379972565158,
       "pass": true,
       "metrics": {
         "mobile": false,
@@ -954,10 +984,10 @@
     },
     {
       "filename": "frames/aerial-night.jpg",
-      "mean": 34.881735133218,
-      "sd": 36.16247193837862,
+      "mean": 37.428032763353116,
+      "sd": 39.20206561122798,
       "whiteFraction": 0.00008659122085048011,
-      "blackFraction": 0.030859053497942386,
+      "blackFraction": 0.03082818930041152,
       "pass": true,
       "metrics": {
         "mobile": false,
@@ -1037,10 +1067,20 @@
       }
     },
     {
+      "handLight": {
+        "left": {
+          "p10": 163,
+          "median": 179
+        },
+        "right": {
+          "p10": 156,
+          "median": 179
+        }
+      },
       "filename": "frames/hero-mist.jpg",
-      "mean": 148.36780486289237,
-      "sd": 55.618777360922536,
-      "whiteFraction": 0.00007544581618655693,
+      "mean": 154.827003004872,
+      "sd": 54.67263466880225,
+      "whiteFraction": 0.00007458847736625514,
       "blackFraction": 8.573388203017833e-7,
       "pass": true,
       "metrics": {
@@ -1122,9 +1162,9 @@
     },
     {
       "filename": "frames/walk-mist.jpg",
-      "mean": 135.93626313079415,
-      "sd": 55.60342637258175,
-      "whiteFraction": 0.0013991769547325103,
+      "mean": 143.91459884585518,
+      "sd": 54.727891118991494,
+      "whiteFraction": 0.0014000342935528121,
       "blackFraction": 8.573388203017833e-7,
       "pass": true,
       "metrics": {
@@ -1206,9 +1246,9 @@
     },
     {
       "filename": "frames/hands-mist.jpg",
-      "mean": 147.3993910869499,
-      "sd": 51.88767698318518,
-      "whiteFraction": 0.00007030178326474622,
+      "mean": 159.9253729864036,
+      "sd": 45.97569128292572,
+      "whiteFraction": 0.000071159122085048,
       "blackFraction": 0.0000017146776406035665,
       "pass": true,
       "metrics": {
@@ -1290,8 +1330,8 @@
     },
     {
       "filename": "frames/aerial-mist.jpg",
-      "mean": 150.57478049743872,
-      "sd": 37.70880775309049,
+      "mean": 151.281455718891,
+      "sd": 38.26613613439452,
       "whiteFraction": 0.00005829903978052126,
       "blackFraction": 0,
       "pass": true,
@@ -1374,9 +1414,9 @@
     },
     {
       "filename": "frames/resonance.jpg",
-      "mean": 136.1277652570514,
-      "sd": 48.72151784098782,
-      "whiteFraction": 0.0000017146776406035665,
+      "mean": 142.71639340807607,
+      "sd": 50.6739206711901,
+      "whiteFraction": 0.00000257201646090535,
       "blackFraction": 0,
       "pass": true,
       "metrics": {
@@ -1463,19 +1503,23 @@
     "woods": true,
     "backend": true,
     "hero-sunset": true,
+    "stone-hero-sunset": true,
     "sound": true,
     "walk-sunset": true,
     "hands-sunset": true,
     "aerial-sunset": true,
     "hero-day": true,
+    "stone-hero-day": true,
     "walk-day": true,
     "hands-day": true,
     "aerial-day": true,
     "hero-night": true,
+    "stone-hero-night": true,
     "walk-night": true,
     "hands-night": true,
     "aerial-night": true,
     "hero-mist": true,
+    "stone-hero-mist": true,
     "walk-mist": true,
     "hands-mist": true,
     "aerial-mist": true,
@@ -1565,8 +1609,8 @@
     "lanterns": 140
   },
   "audio": {
-    "rms": 0.12531106235391598,
-    "peak": 0.7036660313606262,
+    "rms": 0.12531106235765546,
+    "peak": 0.7036661505699158,
     "seconds": 67
   },
   "pass": true,
