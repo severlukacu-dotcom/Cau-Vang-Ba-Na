@@ -16,19 +16,72 @@ function unpack(sculpture: string) {
   const coords = Float32Array.from(new Int16Array(data, 4, 3 * count), (x) => x / 1024)
   const indices = new Uint16Array(data, 4 + count * 6, (data.byteLength - 4 - count * 9) / 2)
   indices.reverse()
-  const colors = new Uint8Array(data, data.byteLength - count * 3)
+  // The sculpture file already contains moss and occlusion in linear colour.
+  // Keep the mineral base visible even in a deep crease. Float attributes avoid
+  // tightly packed, 3-byte vertex strides on mobile GPUs.
+  const baked = new Uint8Array(data, data.byteLength - count * 3)
+  const colors = Float32Array.from(baked, (v) => 0.239 + 0.75 * (v / 255))
   const geometry = new T.BufferGeometry()
   geometry.setAttribute('position', new T.BufferAttribute(coords, 3))
-  geometry.setAttribute('color', new T.BufferAttribute(colors, 3, true))
+  geometry.setAttribute('color', new T.BufferAttribute(colors, 3))
   geometry.setIndex(new T.BufferAttribute(indices, 1))
   geometry.computeVertexNormals()
   return geometry
+}
+
+// Box-project the fine stone grain at load time. Reuse smooth normals along
+// the UV seams so that no triangle edge turns into a hard lighting edge.
+function stoneUV(g: T.BufferGeometry) {
+  const p = g.getAttribute('position'),
+    n = g.getAttribute('normal'),
+    c = g.getAttribute('color')
+  const src = g.index!.array
+  const lookup = new Int32Array(3 * p.count).fill(-1)
+  const positions: number[] = [],
+    normals: number[] = [],
+    colours: number[] = [],
+    uv: number[] = [],
+    triangles: number[] = []
+  const face = new V(),
+    a = new V(),
+    b = new V(),
+    origin = new V()
+  for (let i = 0; i < src.length; i += 3) {
+    origin.fromBufferAttribute(p, src[i])
+    a.fromBufferAttribute(p, src[i + 1]).sub(origin)
+    b.fromBufferAttribute(p, src[i + 2]).sub(origin)
+    face.crossVectors(a, b)
+    const ax = Math.abs(face.x),
+      ay = Math.abs(face.y),
+      az = Math.abs(face.z)
+    const plane = ax > ay && ax > az ? 0 : ay > az ? 1 : 2
+    for (let j = i; j < i + 3; j++) {
+      const k = src[j],
+        slot = k * 3 + plane
+      if (lookup[slot] < 0) {
+        lookup[slot] = positions.length / 3
+        const x = p.getX(k),
+          y = p.getY(k),
+          z = p.getZ(k)
+        positions.push(x, y, z)
+        normals.push(n.getX(k), n.getY(k), n.getZ(k))
+        colours.push(c.getX(k), c.getY(k), c.getZ(k))
+        uv.push((plane === 0 ? z : x) / 5.2, (plane === 1 ? z : y) / 5.2)
+      }
+      triangles.push(lookup[slot])
+    }
+  }
+  g.setAttribute('position', new T.Float32BufferAttribute(positions, 3))
+  g.setAttribute('normal', new T.Float32BufferAttribute(normals, 3))
+  g.setAttribute('color', new T.Float32BufferAttribute(colours, 3))
+  g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2))
+  g.setIndex(triangles)
+  return g
 }
 function hands(scene: T.Scene) {
   const geometry = unpack(sculpture),
     simple = unpack(distant)
   const models: T.Mesh[] = []
-  const mat = standard('#f2f0ee', 0.016, 0.873, { vertexColors: true })
   const rand = rng(998),
     c = canvas(512)
   const img = c.createImageData(512, 512)
@@ -52,7 +105,10 @@ function hands(scene: T.Scene) {
       n += weight * noise(x * i, y * i, i)
       f += weight
     }
-    img.data.set([255 * (0.5 + (n / f - 0.5) * 1.49), rand() * 255, rand() * 205 + 50, 255], k)
+    const grain = rand() + rand() - 1
+    const level = T.MathUtils.clamp(244 + (n / f - 0.5) * 185 + grain * 35, 165, 255)
+    const lichen = T.MathUtils.smoothstep(0.5 - n / f, 0.078, 0.19)
+    img.data.set([level - lichen * 7, level, level - lichen * 19, 255], k)
   }
   c.putImageData(img, 0, 0)
   // Fractures branch across the calcium crust, thinner than the weather stains.
@@ -67,67 +123,26 @@ function hands(scene: T.Scene) {
       if (w > 1 && rand() < 0.125)
         fissure(x, y, ang + (rand() < 0.5 ? -0.77 : 0.77), Math.floor(rand() * 15) + 5, w * 0.54)
     }
-    c.strokeStyle = 'rgba(34,22,4,.27)'
+    c.strokeStyle = 'rgba(142,132,112,.20)'
     c.lineWidth = w * 3
     c.stroke(stroke)
-    c.strokeStyle = 'rgba(18,12,0,.97)'
+    c.strokeStyle = 'rgba(118,111,97,.74)'
     c.lineWidth = w
     c.stroke(stroke)
   }
   for (let j = 0; j < 52; j++)
     fissure(rand() * 512, rand() * 512, rand() * tau, 9 + rand() * 33, 0.51 + rand() * 1.04)
-  const patina = texture(c, false)
-  mat.onBeforeCompile = (s) => {
-    s.uniforms.marble = { value: patina }
-    s.vertexShader =
-      'varying vec3 rockPos; varying vec3 rockNormal;\n' +
-      s.vertexShader.replace(
-        '#include <begin_vertex>',
-        '#include <begin_vertex>\nrockPos=position;rockNormal=normal;',
-      )
-    s.fragmentShader =
-      `varying vec3 rockPos; varying vec3 rockNormal;uniform sampler2D marble;
-       vec3 triplanar(vec3 p,vec3 w){
-         return texture2D(marble,p.zy).rgb*w.x+texture2D(marble,p.xz).rgb*w.y+texture2D(marble,p.xy).rgb*w.z;
-       }
-       ` +
-      s.fragmentShader
-        .replace(
-          '#include <color_fragment>',
-          `#include <color_fragment>
-      vec3 p=rockPos;
-      vec3 w=pow(abs(rockNormal),vec3(4.));
-      w/=max(dot(w,vec3(1.)),.001);
-      vec3 a=triplanar(p*.09,w);
-      vec3 b=triplanar(p*.342+vec3(.18,.28,.4),w);
-      vec3 g=triplanar(p*1.23,w);
-      float stain=.55*a.r+.27*b.r+.18*g.r+.07*(g.g-.5);
-      float grey=smoothstep(.485,.56,stain);
-      float dark=smoothstep(.55,.64,stain+.04*(b.b-.5));
-      float moss=smoothstep(.554,.665,.53*b.r+.38*a.r+.09*g.g-.008*p.y);
-      vec3 stone=mix(vec3(.796,.826,.852),vec3(.295,.334,.342),grey);
-      stone=mix(stone,vec3(.078,.098,.094),dark);
-      stone=mix(stone,vec3(.143,.164,.068)*(.29+1.25*g.r),moss);
-      float cracks=1.-smoothstep(.136,.398,a.r);
-      float grain=.4*g.g+.31*b.b+.29*g.r;
-      diffuseColor.rgb*=stone*(.527+.93*grain)*(1.-.38*cracks);
-      float ao=smoothstep(-2.7,-.64,p.y);
-      diffuseColor.rgb*=1.-.53*(1.-ao)*(1.-smoothstep(1.,4.,abs(p.z)));
-      float relief=.058*a.r+.045*b.r+.009*g.g-.014*cracks;
-    `,
-        )
-        .replace(
-          '#include <normal_fragment_maps>',
-          `
-      #include <normal_fragment_maps>
-      vec3 gradX=dFdx(-vViewPosition),gradY=dFdy(-vViewPosition);
-      vec3 rx=cross(gradY,normal),ry=cross(normal,gradX);
-      float det=dot(gradX,rx);
-      vec3 bump=(dFdx(relief)*rx+dFdy(relief)*ry)*sign(det);
-      normal=normalize(normal-clamp(bump/max(abs(det),.000001),vec3(-.54),vec3(.54)));
-      `,
-        )
-  }
+  // Only the fine surface detail comes from the texture. No custom
+  // derivative-based normal perturbation, and no second baked shadow layer.
+  const patina = texture(c)
+  const mat = standard('#fffefb', 0, 0.91, {
+    map: patina,
+    vertexColors: true,
+    emissive: new T.Color(0.042, 0.043, 0.044),
+    emissiveMap: patina,
+  })
+  const moonFill = new T.Color(0.073, 0.102, 0.156)
+  const skyFill = mat.emissive.clone()
   for (let sign of [-1, 1]) {
     const obj = new T.Mesh(geometry, mat),
       t = sign * handAngle
@@ -152,8 +167,8 @@ function hands(scene: T.Scene) {
         g.computeVertexNormals()
         return g
       }
-      obj.userData.hi = vary(geometry.clone())
-      obj.userData.low = vary(simple.clone())
+      obj.userData.hi = stoneUV(vary(geometry.clone()))
+      obj.userData.low = stoneUV(vary(simple.clone()))
     } else {
       obj.userData.hi = geometry
       obj.userData.low = simple
@@ -164,7 +179,10 @@ function hands(scene: T.Scene) {
     scene.add(obj)
     models.push(obj)
   }
-  return (camera: T.Camera, moving: boolean) => {
+  stoneUV(geometry)
+  stoneUV(simple)
+  return (camera: T.Camera, moving: boolean, night: number) => {
+    mat.emissive.lerpColors(skyFill, moonFill, night)
     for (const m of models) {
       const d = m.position.distanceTo(camera.position)
       m.geometry = d > 84 || (moving && d > 17) ? m.userData.low : m.userData.hi
@@ -373,7 +391,7 @@ export function bridge(scene: T.Scene) {
   plants.finish(beds, false)
   scene.add(beds)
   return (night: number, pulse: number, camera: T.Camera, moving: boolean) => {
-    detail(camera, moving)
+    detail(camera, moving, night)
     beds.visible =
       camera.position.length() < 145 &&
       !(moving && camera.position.length() > 46 && camera.position.y > 4)

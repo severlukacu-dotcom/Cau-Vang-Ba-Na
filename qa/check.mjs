@@ -109,7 +109,47 @@ try {
       sd = Math.sqrt(sum2 / n - mean * mean)
     const pass =
       sd > 16 && white / n < 0.035 && black / n < 0.4 && metrics.resolution.join() === '1440,810'
+    // Sample the fingers, thumb and palm of each hand in the fixed hero view.
+    // Normalized to a 960 × 540 reference frame. A whole-frame mean cannot
+    // detect a single black hand in a bright landscape.
+    let handLight
+    if (tag.startsWith('hero-')) {
+      const sample = (spots) => {
+        const values = []
+        for (const [x, y] of spots) {
+          const cx = Math.round((x * viewport.width) / 960)
+          const cy = Math.round((y * viewport.height) / 540)
+          for (let j = -10; j <= 10; j++)
+            for (let i = -10; i <= 10; i++) {
+              const idx = ((cy + j) * viewport.width + cx + i) * 3
+              values.push(0.2126 * rgb[idx] + 0.7152 * rgb[idx + 1] + 0.0722 * rgb[idx + 2])
+            }
+        }
+        values.sort((a, b) => a - b)
+        return {
+          p10: Math.round(values[Math.floor(values.length * 0.1)]),
+          median: Math.round(values[Math.floor(values.length * 0.5)]),
+        }
+      }
+      handLight = {
+        left: sample([
+          [282, 232],
+          [372, 278],
+          [410, 389],
+        ]),
+        right: sample([
+          [641, 197],
+          [757, 221],
+          [697, 298],
+        ]),
+      }
+      const night = tag === 'hero-night'
+      checks['stone-' + tag] = Object.values(handLight).every(
+        (m) => m.p10 > (night ? 63 : 95) && m.median > (night ? 88 : 132) && m.median < 243,
+      )
+    }
     screens.push({
+      handLight,
       filename,
       mean,
       sd,
@@ -143,11 +183,13 @@ try {
               ritual: false,
               hud: true,
             })
-      checks[camera + '-' + atmosphere] = metrics.atmosphere === atmosphere && metrics.camera === camera
+      checks[camera + '-' + atmosphere] =
+        metrics.atmosphere === atmosphere && metrics.camera === camera
       await capture(camera + '-' + atmosphere, metrics)
       if (i + j === 0) {
         report.audio = await page.evaluate(() => window.__testAudio())
-        checks.sound = report.audio.peak <= 0.82 && report.audio.rms >= 0.12 && report.audio.rms <= 0.15
+        checks.sound =
+          report.audio.peak <= 0.82 && report.audio.rms >= 0.12 && report.audio.rms <= 0.15
         console.log('Sound', report.audio)
       }
     }
